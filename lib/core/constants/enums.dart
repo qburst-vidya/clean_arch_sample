@@ -1,0 +1,1 @@
+enum Flavour {test, dev, prod}
